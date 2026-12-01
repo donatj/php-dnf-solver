@@ -19,7 +19,7 @@
 		"friendsofphp/php-cs-fixer": "^3.95",
 		"phpstan/phpstan": "=2.3.7",
 		"phpunit/phpunit": "^10",
-		"slevomat/coding-standard": "^8.31",
+		"slevomat/coding-standard": "^8.32",
 		"squizlabs/php_codesniffer": "^4.0"
 	},
 	"license": "MIT",
